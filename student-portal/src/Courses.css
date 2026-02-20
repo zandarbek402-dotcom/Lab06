@@ -1,0 +1,26 @@
+/* src/Courses.css */
+.courses-container {
+  margin-top: 20px;
+}
+
+.courses-container button {
+  padding: 10px;
+  background-color: #333;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.courses-container button:hover {
+  background-color: #555;
+}
+
+.course-link {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.course-link:hover {
+  text-decoration: underline;
+}
